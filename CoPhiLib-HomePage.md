@@ -1,3 +1,0 @@
-CoPhiLib Wiki
-
-[Specifications](Specifications)
