@@ -1,3 +1,3 @@
-# CoPhiLib Wiki HomePage
-[User-Stories](User Stories)
-[Specifications](Specifications)
+# CoPhiLib Wiki HomePage  
+* [User Stories](User-Stories)  
+* [Specifications](Specifications)  
